@@ -119,7 +119,7 @@ Used SQLite to perform queries such as:
 1. Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/aaditya-jagtap07/Smartphone-Market-Analysis.git
 ```
 
 2. Navigate to the project folder:
